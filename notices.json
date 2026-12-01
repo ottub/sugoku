@@ -2,663 +2,847 @@
   "_comment": "数極アプリのお知らせ。ここを編集して git push すると、アプリを更新しなくても数分で全端末に反映されます。書式は https://github.com/ottub/MathProblemApp の tools/notices_schema.md を参照。",
   "notices": [
     {
+      "titleEn": "Kiwami Pass: Snowlight and New Year's Eve + Winter Snow skin",
       "title": "極みパス「雪明かりと除夜」開催。新スキン「雪」も登場",
+      "bodyEn": "The 30-tier Kiwami Pass, “Snowlight and New Year's Eve,” runs December 1–31. It has 8 exclusive rewards: the Powder Snow, Winter Icicles, Yuzu Bath, and New Year's Eve profile frames, the Snowlight Solver and December Mastery titles, and the Yukiusagi and Joya icons. The other 22 tiers award coins. The new Winter Snow skin costs 100 coins in the Shop. Practice against a snowy daytime landscape with its own music.\n\nWe redesigned the title screen, Units, quizzes, results, Leaderboard, Settings, Titles, Shop, and Kiwami Pass, and made diagrams and tables in problems easier to read. Common Test Prep now has 15 new practice booklets, 1 for each of 15 math topics.",
       "body": "12月1日から31日まで、全30段の極みパス「雪明かりと除夜」を開催します。限定の報酬は8つ（プロフィール枠「粉雪」「氷柱」「柚子湯」「除夜」／二つ名「雪明かりの解者」「十二月の極み」／アイコン「ユキウサギ」「ジョヤ」）で、ほかの22段の報酬はコインです。新スキン「雪」も追加しました。ショップで100コインと交換でき、昼の雪原の画面と専用の曲で解けます。\n\nタイトル・単元選択・問題・結果・ランキング・設定・称号・ショップ・極みパスの画面を作り直し、問題に出る図と表も読みやすくしました。共通テスト対策には、単元別の冊子を数学の15分野に1冊ずつ、計15冊追加しています。",
       "heroIcon": "snowflake",
       "bullets": [
         {
+          "textEn": "December 1–31: Snowlight and New Year's Eve Kiwami Pass, with 30 tiers and 8 exclusive rewards",
           "icon": "calendar",
           "text": "12月1日〜31日、極みパス「雪明かりと除夜」（全30段、限定の報酬8つ）"
         },
         {
+          "textEn": "New Winter Snow skin: a snowy daytime landscape and its own music for 100 coins",
           "icon": "sparkles",
           "text": "新スキン「雪」（100コイン、昼の雪原の画面と専用の曲）"
         },
         {
+          "textEn": "Redesigned the title screen, Units, quizzes, results, and more",
           "icon": "paintbrush",
           "text": "タイトル・単元選択・問題・結果などの画面を作り直し"
         },
         {
+          "textEn": "Added 15 booklets, 1 for each of 15 math topics, in the Common Test plan",
           "icon": "books.vertical",
           "text": "単元別の冊子を数学の15分野に1冊ずつ、計15冊追加（共通テスト対策プラン）"
         },
         {
+          "textEn": "Replaced 9 answer booklets and showed how to substitute values into formulas",
           "icon": "doc.text",
           "text": "解答冊子9冊を差し替え、解説に公式へ値を当てはめた式を書き足し"
         },
         {
+          "textEn": "Corrected problem text and answer choices, and fixed issues with retrying problems and more",
           "icon": "wrench.and.screwdriver",
           "text": "問題文や選択肢の誤りを直し、解き直しなどの不具合を修正"
         }
       ],
+      "highlightEn": "We remade 9 answer booklets. Notes from older versions of these booklets will no longer appear. You'll see a message when you open an affected booklet.",
       "highlight": "解答冊子9冊を作り直したため、この9冊では前の版の書き込みが表示されません。該当する冊子を開くと、そのことをお知らせします。",
       "id": 18,
       "date": "2026/11/29",
       "releaseVersion": "2.4.0",
+      "subtitleEn": "Released Nov 29, 2026 · ver 2.4.0",
       "subtitle": "2026/11/29 公開　ver 2.4.0"
     },
     {
+      "titleEn": "Easier review and Mock 6",
       "title": "復習が便利に。通し模試 第6回を追加",
+      "bodyEn": "The app now saves problems you get wrong so you can retry them in Review. “Today's review” brings problems back on later days, and Common Test Prep lists parts where you didn't earn full credit.\n\nWe added Mock 6 for Math I & A and Math II, B & C. Tap “Details” on the progress card to see scores for each question and part. Booklets open in a two-page spread on iPad in landscape.",
       "body": "間違えた問題を自動で記録し、復習の画面から解き直せるようにしました。日をあけて出し直す「今日の復習」や、共通テストで満点にならなかった小問の一覧も加えています。\n\n共通テスト対策には通し模試 第6回（数学Ⅰ・A／数学Ⅱ・B・C）を加え、成績カードの「詳しく」から大問・小問ごとの得点を見られるようにしました。iPad の横向きでは冊子を見開きで表示します。",
       "heroIcon": "arrow.counterclockwise",
       "bullets": [
         {
+          "textEn": "Automatically saves up to 20 missed problems for free and up to 500 with Premium",
           "icon": "xmark.circle",
           "text": "間違えた問題を自動で記録（無料は20問、プレミアムは500問まで）"
         },
         {
+          "textEn": "Added “Today's review” and “Topics to overcome”",
           "icon": "calendar",
           "text": "「今日の復習」と「克服中の単元」"
         },
         {
+          "textEn": "Open the answer booklet from the list of Common Test parts where you didn't earn full credit",
           "icon": "list.bullet.rectangle",
           "text": "共通テストで満点にならなかった小問の一覧から解答冊子へ"
         },
         {
+          "textEn": "Filter and sort bookmarks by unit",
           "icon": "bookmark",
           "text": "ブックマークを単元で絞り込み・並べ替え"
         },
         {
+          "textEn": "Added Mock 6 for Math I & A and Math II, B & C",
           "icon": "doc.text",
           "text": "通し模試 第6回（数学Ⅰ・A／数学Ⅱ・B・C）を追加"
         },
         {
+          "textEn": "Progress details show scores by question and part, and how your scores change over time",
           "icon": "chart.bar",
           "text": "成績の詳細：大問・小問ごとの得点と点数の推移"
         },
         {
+          "textEn": "Booklets open in a two-page spread on iPad in landscape. Unit booklets skip the cover.",
           "icon": "book",
           "text": "iPad の横向きで冊子を見開き表示。単元別の冊子は表紙を省いて開きます"
         }
       ],
+      "highlightEn": "We remade the booklets, so notes from earlier versions of any math booklet will no longer appear. You'll see a message when you open an affected booklet.",
       "highlight": "冊子を作り直したため、数学の冊子すべてで、前の版の書き込みが表示されません。該当する冊子を開くと、そのことをお知らせします。",
       "id": 17,
       "date": "2026/11/13",
       "releaseVersion": "2.3.1",
+      "subtitleEn": "Released Nov 13, 2026 · ver 2.3.1",
       "subtitle": "2026/11/13 公開　ver 2.3.1"
     },
     {
+      "titleEn": "Kiwami and ad access to Common Test booklets",
       "title": "キワミが登場。共通テストの冊子を広告でも読めるように",
+      "bodyEn": "The Legend skin “Kiwami” is here. Complete 1 Ranked Match (10 problems) by December 31 to get it, regardless of how many you get right. You can keep using it after the event ends.\n\nIn Common Test Prep, the 1 free booklet in each topic is now first, at 001, and the other booklets have been renumbered. Watch a video ad to unlock booklet 002 or 003 for 7 days per booklet. First-time Common Test plan subscribers get a 1-week free trial. PDF saving and sharing are unavailable during the trial.",
       "body": "レジェンドスキン「キワミ」を追加しました。12月31日まで、極位戦を1回（10問）最後まで解くともらえます。正解の数は問わず、もらったスキンは期間が終わっても使えます。\n\n共通テスト対策では、各分野の無料の1冊を先頭（001）に並べ、番号を振り直しました。002・003は動画広告を見ると1冊ごとに7日間読めます。共通テスト対策プランをはじめて購読する方には1週間の無料お試しがあり、お試し中は PDF の保存・共有はできません。",
       "heroIcon": "sparkles",
       "bullets": [
         {
+          "textEn": "Get the Legend skin “Kiwami” by completing 1 Ranked Match by December 31",
           "icon": "sparkles",
           "text": "レジェンドスキン「キワミ」（12月31日まで、極位戦を1回解くともらえます）"
         },
         {
+          "textEn": "Watch a video ad to unlock Common Test booklets 002 and 003 for 7 days each",
           "icon": "play.rectangle",
           "text": "共通テストの002・003は動画広告で1冊ごとに7日間読めます"
         },
         {
+          "textEn": "1-week free trial for first-time subscribers",
           "icon": "gift",
           "text": "はじめて購読する方に1週間の無料お試し"
         },
         {
+          "textEn": "Expanded some of the explanations in mock exam answer booklets",
           "icon": "doc.text",
           "text": "模試の解答冊子の一部を詳しく書き直し"
         },
         {
+          "textEn": "Jump to a question from the “Answers” tab in Full mock exams",
           "icon": "list.number",
           "text": "通し模試の「解答・解説」に大問へ飛ぶボタン"
         },
         {
+          "textEn": "Updated Ranked Match questions. At lower ratings, most problems are easy.",
           "icon": "chart.line.uptrend.xyaxis",
           "text": "極位戦の出題を見直し。レートが低い間は易しい問題が中心です"
         },
         {
+          "textEn": "Fixed iPhone layouts in portrait and landscape, and buttons that wouldn't respond for booklets with long titles",
           "icon": "wrench.and.screwdriver",
           "text": "iPhone の縦・横の表示崩れと、題名の長い冊子でボタンが押せない不具合を修正"
         }
       ],
+      "highlightEn": "We remade all Math II, B & C problem booklets, all mock exam answer booklets, and some other booklets. Notes from earlier versions of those booklets will no longer appear. You'll see a message when you open an affected booklet.",
       "highlight": "冊子を作り直したため、数学Ⅱ・B・C の問題冊子すべて、模試の解答冊子すべて、そのほか一部の冊子では、前の版の書き込みが表示されません。該当する冊子を開くと、そのことをお知らせします。",
       "id": 16,
       "date": "2026/11/10",
       "releaseVersion": "2.3.0",
+      "subtitleEn": "Released Nov 10, 2026 · ver 2.3.0",
       "subtitle": "2026/11/10 公開　ver 2.3.0"
     },
     {
+      "titleEn": "Mythic frames and problem reporting",
       "title": "ミシック枠と問題の報告",
+      "bodyEn": "We added 3 animated profile frames: Vermilion Bird Flames, Phantom Butterfly Dance, and Deep Sea Ripples. Each costs 20 coins in the Shop. Expand or collapse the Mythic and Rare groups for icons and frames in the Shop. In your profile, use “Icon & frame” to preview your choices. Kiwami Pass rewards are now on a map that shows all 30 tiers.\n\nTap the flag on the quiz screen to report errors in a problem or its answer.\n\nCommon Test Prep now has 7 new unit booklets on “Expressions and proofs” and “Complex numbers and equations.” Mock exams and all other unit booklets show estimated average scores and difficulty based on correct-answer rates from the actual exam.",
       "body": "動くプロフィール枠「朱雀の羽炎」「幻蝶の舞」「深海のゆらぎ」を追加しました。ショップで各20コインと交換できます。ショップのアイコンと枠は、ミシック・レアの種類ごとに開いたり閉じたりできます。プロフィールの「アイコンと枠」では、仕上がりを見ながら選べます。極みパスのティア報酬は、30のティアを見渡せるマップになりました。\n\n問題画面の旗のボタンから、問題文や答えの誤りを報告できるようになりました。\n\n共通テスト対策では「式と証明・複素数と方程式」の単元別教材を7冊追加し、模試と、今回追加した7冊を除く単元別教材には、本番の正答率から推定した平均点と難易度を表示します。",
       "heroIcon": "sparkles",
       "bullets": [
         {
+          "textEn": "3 Mythic profile frames, 20 coins each",
           "icon": "sparkles",
           "text": "ミシックのプロフィール枠3種（各20コイン）"
         },
         {
+          "textEn": "Expand or collapse icon and frame groups in the Shop",
           "icon": "square.grid.2x2",
           "text": "ショップのアイコンと枠を種類ごとに開閉"
         },
         {
+          "textEn": "Preview your choices in “Icon & frame” on your profile",
           "icon": "person.crop.circle",
           "text": "プロフィールの「アイコンと枠」で仕上がりを見ながら選べる"
         },
         {
+          "textEn": "See Kiwami Pass tier rewards on a map",
           "icon": "map",
           "text": "極みパスのティア報酬をマップで表示"
         },
         {
+          "textEn": "Tap the flag on a problem to report an error",
           "icon": "flag",
           "text": "問題画面の旗のボタンから誤りを報告"
         },
         {
+          "textEn": "7 booklets on “Expressions and proofs” and “Complex numbers and equations.” The first is free.",
           "icon": "books.vertical",
           "text": "「式と証明・複素数と方程式」の単元別教材を7冊追加（1冊目は無料）"
         },
         {
+          "textEn": "See estimated average scores and difficulty for mock exams and existing unit booklets",
           "icon": "chart.bar",
           "text": "模試と既存の単元別教材に、推定の平均点と難易度を表示"
         },
         {
+          "textEn": "Corrected problems and solutions in some booklets",
           "icon": "checkmark.seal",
           "text": "一部の冊子の問題文・解説の誤りを修正"
         }
       ],
+      "highlightEn": "We remade the booklets, so handwritten notes from earlier versions will no longer appear. You'll see a message when you open a booklet that has older notes.",
       "highlight": "冊子を組み直したため、前の版で冊子に手書きした内容は表示されません。手書きのある冊子を開くと、そのことをお知らせします。",
       "id": 15,
       "date": "2026/11/1",
       "releaseVersion": "2.2.0",
+      "subtitleEn": "Released Nov 1, 2026 · ver 2.2.0",
       "subtitle": "2026/11/1 公開　ver 2.2.0"
     },
     {
+      "titleEn": "98 Common Test practice booklets",
       "title": "共通テスト形式の単元別教材が98冊に",
+      "bodyEn": "We added 39 unit booklets for Math I & A and Math II, B & C. The collection now has 7 booklets for each of the 14 topics, for a total of 98. The new booklets are available with the Common Test plan.\n\nWe adjusted line spacing, margins, answer choices, and diagram placement to match the actual Common Test more closely. If a new part won't fit at the bottom of a page in a problem booklet, it starts at the top of the next page. In existing booklets, we added 1 sentence before each dialogue to introduce the speakers and the topic. Handwritten notes from earlier versions of the remade booklets will no longer appear.\n\nWe also corrected errors in some problems and solutions.",
       "body": "数学Ⅰ・Aと数学Ⅱ・B・Cの単元別教材を39冊追加しました。14の分野すべてが各7冊、計98冊です。追加した教材は「共通テスト対策プラン」で使えます。\n\n冊子の行の間隔・余白・解答群の並び・図の置き方を、本番の共通テストの冊子に近づけました。問題冊子では、新しい小問がページの残りに収まらないとき、次のページの頭から始まります。これまでの冊子の会話文の前には、話し手と話題を示す1文を加えました。冊子を作り直したため、前の版で冊子に手書きした内容は表示されません。\n\nあわせて、一部の冊子の問題文・解説の誤りを直しました。",
       "heroIcon": "books.vertical",
       "bullets": [
         {
+          "textEn": "39 new unit booklets, for a total of 98 across 14 topics with 7 booklets each",
           "icon": "books.vertical",
           "text": "単元別教材を39冊追加（14分野×7冊、計98冊）"
         },
         {
+          "textEn": "Booklet layouts now more closely match the actual Common Test",
           "icon": "doc.text",
           "text": "冊子の紙面を本番の共通テストに近づけた"
         },
         {
+          "textEn": "Parts that don't fit start at the top of the next page in problem booklets",
           "icon": "arrow.down.doc",
           "text": "問題冊子で、収まらない小問は次のページの頭から"
         },
         {
+          "textEn": "Added 1 sentence to introduce the speakers and topic before dialogues in existing booklets",
           "icon": "text.bubble",
           "text": "これまでの冊子の会話文の前に、話し手と話題の1文を追加"
         },
         {
+          "textEn": "Handwritten notes from earlier versions no longer appear in remade booklets",
           "icon": "pencil.slash",
           "text": "作り直した冊子では、前の版の手書きは表示されません"
         },
         {
+          "textEn": "Corrected problems and solutions in some booklets",
           "icon": "checkmark.seal",
           "text": "一部の冊子の問題文・解説の誤りを修正"
         }
       ],
+      "highlightEn": "Find the new booklets under “Units” in Common Test Prep. They require the Common Test plan.",
       "highlight": "追加した教材は「共通テスト対策」の「単元別の演習」に並んでいます。使うには「共通テスト対策プラン」が必要です。",
       "id": 14,
       "date": "2026/10/26",
       "releaseVersion": "2.1.5",
+      "subtitleEn": "Released Oct 26, 2026 · ver 2.1.5",
       "subtitle": "2026/10/26 公開　ver 2.1.5"
     },
     {
+      "titleEn": "Get the Yukine skin free through October 31",
       "title": "期間限定：ユキネのスキンを無料で入手できます",
+      "bodyEn": "The Yukine skin is free through October 31.\n\nSign in on the latest version of the app and the event will appear automatically. Sign in during the event to claim the skin.",
       "body": "10月31日までの期間限定で、ユキネのスキンを無料で入手できます。\n\n最新バージョンのアプリでログインすると、イベントが自動で表示されます。期間内にログインして、受け取ってください。",
       "heroIcon": "gift.fill",
       "bullets": [
         {
+          "textEn": "Available through October 31",
           "icon": "calendar",
           "text": "開催期間は10月31日まで"
         },
         {
+          "textEn": "Claim the Yukine skin for free",
           "icon": "gift.fill",
           "text": "ユキネのスキンを無料で入手できます"
         },
         {
+          "textEn": "Sign in on the latest version and the event appears automatically",
           "icon": "sparkles",
           "text": "最新バージョンのアプリでログインするとイベントが自動で表示"
         }
       ],
+      "highlightEn": "The event runs through October 31. It appears automatically when you sign in on the latest version.",
       "highlight": "期間は10月31日まで。最新バージョンのアプリでログインすると、イベントが自動で表示されます。",
       "id": 13,
       "date": "2026/10/26",
+      "subtitleEn": "October 26–31, 2026",
       "subtitle": "開催期間　2026/10/26 〜 10/31"
     },
     {
+      "titleEn": "Mythic icons and rewritten solutions",
       "title": "ミシックアイコン登場・解説を書き直し",
+      "bodyEn": "We added 5 Mythic icons. Each costs 30 coins in the Shop. Tap an icon to see it move and hear its voice. The new Frost Night skin costs 100 coins. Kiwami Pass Vol. 3, “Quiet Frost Night,” starts November 1.\n\nWe rewrote the full solutions for most units in Practice by unit across Math I & A, Math II, B & C, and Math III. You can follow each algebraic step and see why each method was chosen. We also rewrote the answers and solutions for Common Test-style booklets.\n\nWe corrected errors in some problems and solutions, improved line breaks in long expressions, and fixed overlapping labels in diagrams.",
       "body": "新しい種類のアイコン「ミシック」を5人追加しました。ショップで各30コインと交換でき、タップすると声とともに動きます。新スキン「霜夜」も100コインで交換できます。11月1日からの極みパスは Vol.3「霜夜の静寂」です。\n\n単元別演習の「詳しい解説」を、数学Ⅰ・A、数学Ⅱ・B・C、数学Ⅲのほとんどの単元で書き直しました。式変形の途中や、その方針を選ぶ理由まで、1行ずつ追える細かさにしています。共通テスト形式の冊子の解答・解説も書き直しました。\n\nあわせて、一部の解説・問題文の誤りを直し、長い数式の折り返しや図の文字の重なりも見やすく直しました。",
       "heroIcon": "sparkles",
       "bullets": [
         {
+          "textEn": "5 Mythic icons, 30 coins each. Tap to see them move.",
           "icon": "sparkles",
           "text": "ミシックアイコン5人（各30コイン、タップで動く）"
         },
         {
+          "textEn": "New Frost Night skin for 100 coins",
           "icon": "moon.stars",
           "text": "新スキン「霜夜」（100コイン）"
         },
         {
+          "textEn": "Kiwami Pass Vol. 3, “Quiet Frost Night,” starts November 1",
           "icon": "calendar",
           "text": "11月1日から極みパス Vol.3「霜夜の静寂」"
         },
         {
+          "textEn": "Rewrote the full solutions for most units",
           "icon": "text.book.closed",
           "text": "ほとんどの単元の詳しい解説を書き直し"
         },
         {
+          "textEn": "Rewrote the answers and solutions in Common Test-style booklets",
           "icon": "doc.text",
           "text": "共通テスト形式の冊子の解答・解説を書き直し"
         },
         {
+          "textEn": "Corrected errors in some problems and solutions",
           "icon": "checkmark.seal",
           "text": "一部の解説・問題文の誤りを修正"
         },
         {
+          "textEn": "Expressions no longer wrap mid-term or just inside parentheses",
           "icon": "textformat",
           "text": "数式が項の途中や括弧の直後・直前で改行しないように"
         },
         {
+          "textEn": "Made vector arrows and labels on polar graphs easier to read",
           "icon": "chart.xyaxis.line",
           "text": "ベクトルの矢印と極方程式の図の文字を見やすく"
         }
       ],
+      "highlightEn": "Find the Mythic icons and Frost Night skin in the Shop. After checking an answer, tap the “See the full solution” button.",
       "highlight": "ミシックアイコンと霜夜スキンはショップから。解説は答え合わせのあとに出る「詳しい解説を見る」から開けます。",
       "id": 12,
       "date": "2026/10/20",
       "releaseVersion": "2.1.4",
+      "subtitleEn": "Released Oct 20, 2026 · ver 2.1.4",
       "subtitle": "2026/10/20 公開　ver 2.1.4"
     },
     {
+      "titleEn": "59 unit booklets and 5 mock exams per subject",
       "title": "単元別59冊・模試は両科目各5回に",
+      "bodyEn": "We added 28 unit booklets to Common Test Prep, bringing the total to 59. Math I & A and Math II, B & C now have 5 mock exams each, for a total of 10.\n\nGo to “Full mock exams” in Common Test Prep and choose a subject and exam. Mock 1 is free in both subjects, including the problems, answers, and solutions. Mocks 2–5 and the new unit booklets are available with the Common Test plan. Previously free materials are still free.\n\nWe redrew diagrams in the unit booklets and mock exams, and remade the PDFs for the problems, answers, and solutions.",
       "body": "共通テスト対策の単元別教材を28冊追加し、計59冊になりました。数学Ⅰ・Aと数学Ⅱ・B・Cの模試も各5回、計10回収録しました。\n\n模試は「共通テスト対策」の「模試」から科目と回を選んで開けます。両科目とも第1回は無料で、問題と解答・解説を読めます。第2回〜第5回と今回追加した単元別教材は「共通テスト対策プラン」で使えます。これまでの無料教材も引き続き使えます。\n\n単元別教材と模試の図を作り直し、問題冊子と解答・解説のPDFも作り直しました。",
       "heroIcon": "doc.text",
       "bullets": [
         {
+          "textEn": "28 new unit booklets, bringing the total to 59",
           "icon": "books.vertical",
           "text": "単元別教材を28冊追加し、計59冊に"
         },
         {
+          "textEn": "5 mock exams each for Math I & A and Math II, B & C",
           "icon": "doc.text",
           "text": "数学Ⅰ・A／数学Ⅱ・B・Cの模試を各5回収録"
         },
         {
+          "textEn": "Mock 1 is free in both subjects",
           "icon": "lock.open",
           "text": "両科目の模試第1回は無料"
         },
         {
+          "textEn": "Redrew diagrams and remade the problem and answer PDFs",
           "icon": "pencil.tip.crop.circle",
           "text": "図と問題・解答解説のPDFを作り直し"
         }
       ],
+      "highlightEn": "Mock 1 is free in both subjects. The Common Test plan includes Mocks 2–5 and the new unit booklets.",
       "highlight": "模試第1回は両科目とも無料です。第2回〜第5回と新しい単元別教材は共通テスト対策プランで使えます。",
       "id": 11,
       "date": "2026/10/12",
       "releaseVersion": "2.1.3",
+      "subtitleEn": "Released Oct 12, 2026 · ver 2.1.3",
       "subtitle": "2026/10/12 公開　ver 2.1.3"
     },
     {
+      "titleEn": "Write in booklets and see a new results screen",
       "title": "冊子への書き込みと新しい結果画面",
+      "bodyEn": "You can now write directly in Common Test-style problem booklets. We also updated the results screen and its animations, and revised the layout and some problems in the included booklets.\n\nWriting in booklets\nTap the pen in the top-right corner to write on the booklet. Your notes save on your device for each page and are still there when you reopen it. Saving or sharing a PDF with notes requires the Common Test plan. Accept the terms and turn on “PDF export” in Settings to use it. You can still read and write in free booklets.\n\nResults and animations\n• The results screen now says RESULT, and your score and rating count up.\n• Ranked Match promotions, rewards, and streak milestones now come with effects like a bounce or confetti.\n• The Titles screen has 2 tabs, “Medals” and “Titles,” where you can track your progress. We added titles you can earn through activity and an animation when you earn one.\n\nCommon Test-style booklets\n• We updated the typefaces for formulas and symbols and the page breaks in all 31 included booklets to better match the actual exam.\n• We rewrote some problems in topics such as Quadratic functions, Exponential and logarithmic functions, Sequences, Differentiation, and Integration.",
       "body": "共通テスト形式の問題冊子に、手書きで書き込めるようになりました。結果画面と演出も新しくなり、同梱の冊子の組版と一部の問題も見直しました。\n\n【冊子への書き込み】\n冊子の画面右上のペンのボタンから、冊子へ直接書き込めます。書き込みはページごとに端末へ保存され、開き直しても残ります。書き込みを含むPDFの保存・共有は、共通テスト対策プランの機能になりました。設定の「PDFの書き出し」を、利用規約に同意してオンにすると使えます。冊子を開いて読むことと、書き込むことは、無料の教材でもできます。\n\n【結果画面と演出】\n・結果画面の見出しをRESULTに変え、得点やレートが数え上がるようにしました。\n・極位戦の昇格や報酬の獲得、連続正解の節目に、弾む動きや紙吹雪の演出が入ります。\n・称号の画面を「メダル」と「二つ名」の2つのタブに分け、進み具合が見えるようにしました。行動に応じて獲得する二つ名を加え、獲得したときの演出も入ります。\n\n【共通テスト形式の冊子】\n・同梱の31冊の組版を見直し、数式や記号の書体と頁の区切りを本番に近づけました。\n・二次関数・指数対数・数列・微分積分など、一部の教材は問題を書き直しました。",
       "heroIcon": "pencil.tip.crop.circle",
       "bullets": [
         {
+          "textEn": "Write in problem booklets. Notes are saved on your device for each page.",
           "icon": "pencil.tip.crop.circle",
           "text": "問題冊子に手書きで書き込める（ページごとに端末へ保存）"
         },
         {
+          "textEn": "Saving or sharing PDFs with notes requires the Common Test plan",
           "icon": "square.and.arrow.up",
           "text": "書き込み入りPDFの保存・共有は共通テスト対策プランの機能に"
         },
         {
+          "textEn": "The new RESULT screen counts up your score and rating",
           "icon": "chart.bar.fill",
           "text": "結果画面を RESULT に刷新、得点とレートが数え上がる"
         },
         {
+          "textEn": "Confetti and other effects for Ranked Match promotions, rewards, and streak milestones",
           "icon": "sparkles",
           "text": "極位戦の昇格・報酬・連続正解の節目に紙吹雪などの演出"
         },
         {
+          "textEn": "The Titles screen has 2 tabs, “Medals” and “Titles,” with progress for each",
           "icon": "rosette",
           "text": "称号画面を「メダル」「二つ名」の2タブに。進み具合が見える"
         },
         {
+          "textEn": "Matched the exam layout more closely in all 31 included booklets and rewrote some problems",
           "icon": "doc.text",
           "text": "同梱の冊子31冊の組版を本番に近づけ、一部の問題を書き直し"
         }
       ],
+      "highlightEn": "You can also write in free booklets. The pen button is in the upper-right corner.",
       "highlight": "書き込みは無料の教材でも使えます。ペンのボタンは冊子の右上にあります。",
       "id": 10,
       "date": "2026/10/11",
       "releaseVersion": "2.1.2",
+      "subtitleEn": "Released Oct 11, 2026 · ver 2.1.2",
       "subtitle": "2026/10/11 公開　ver 2.1.2"
     },
     {
+      "titleEn": "The Common Test plan and key points for every unit",
       "title": "共通テスト対策プランと単元の要点",
+      "bodyEn": "Common Test Prep now has 31 unit booklets. The first booklet in each topic is free, for a total of 14 free booklets. The other 17 are available with the new Common Test plan, an auto-renewing subscription for ¥480 per month or ¥3,800 per year. We plan to add problems about once a month. We remade the problem and answer booklets with fonts and layouts closer to the actual exam.\n\nKey points\nEvery unit in Math I, A, II, B, III, and C now has a free summary of formulas, when to use them, worked examples, and common mistakes. Open it with the book button in the unit list, or tap “Formulas” above the keypad during Practice by unit or Review.\n\nOther updates\n• When your device uses a language other than Japanese, problem text, answer fields, and choices also appear in English.\n• We added easy problems on finding the maximum and minimum of quadratic functions on a closed interval.\n• If the app closes during a Ranked Match, you can resume on the same day at the next problem. The problem you were on counts as incorrect.\n• We fixed overlapping content on iPhone in landscape.",
       "body": "共通テスト形式の単元別教材を31冊にそろえました。各分野1冊ずつ、計14冊は無料で使えます。残りの17冊は、新しく始めた「共通テスト対策プラン」（月額480円／年額3,800円の自動更新サブスクリプション）で使えます。プランの問題は、今後もおよそ1か月に1回のペースで追加していく予定です。問題冊子と解答・解説の冊子は、本番に近い書体と組み方で作り直しました。\n\n【単元の要点】\n単元ごとに、公式・使いどころ・例題・間違えやすい点をまとめた「要点」を追加しました。数学I・A・II・B・III・Cの全科目に対応し、無料で読めます。単元一覧の本のボタンから開けるほか、単元別の演習と復習では、出題中にテンキーの上の「公式」からも確かめられます。\n\n【そのほか】\n・端末の言語が日本語以外のときは、問題文・解答欄・選択肢も英語で表示します。\n・二次関数の閉区間での最大・最小に、易しい問題を加えました。\n・極位戦の途中でアプリが終了したときは、同じ日のうちなら、表示中の問題を不正解として次の問題から再開します。\n・iPhoneを横向きにしたときの表示の重なりを直しました。",
       "heroIcon": "doc.text.magnifyingglass",
       "bullets": [
         {
+          "textEn": "31 Common Test-style unit booklets, including 1 free booklet per topic for a total of 14",
           "icon": "doc.text",
           "text": "共通テスト形式の単元別教材を31冊に（各分野1冊・計14冊は無料）"
         },
         {
+          "textEn": "New Common Test plan: ¥480/month or ¥3,800/year. We plan to add problems about once a month.",
           "icon": "star.circle",
           "text": "共通テスト対策プラン（月額480円／年額3,800円）を開始。問題はおよそ月1回追加予定"
         },
         {
+          "textEn": "Updated problem and answer booklets to look more like the actual exam",
           "icon": "textformat",
           "text": "問題冊子と解説の冊子を本番に近い書体と組み方に"
         },
         {
+          "textEn": "Key points for every unit: formulas, when to use them, worked examples, and common mistakes",
           "icon": "book",
           "text": "全科目の単元に「要点」（公式・使いどころ・例題・間違えやすい点）"
         },
         {
+          "textEn": "Tap “Formulas” above the keypad while solving a problem to see the key points",
           "icon": "function",
           "text": "出題中にテンキーの上の「公式」から要点を確認"
         },
         {
+          "textEn": "Problem text appears in English if your device uses a language other than Japanese",
           "icon": "globe",
           "text": "端末が日本語以外なら問題文も英語で表示"
         },
         {
+          "textEn": "Resume a Ranked Match at the next problem if the app closes and you return the same day",
           "icon": "arrow.clockwise",
           "text": "極位戦の途中で終了しても、同じ日のうちなら次の問題から再開"
         },
         {
+          "textEn": "Fixed overlapping content on iPhone in landscape",
           "icon": "iphone.landscape",
           "text": "iPhone横向きの表示の重なりを修正"
         }
       ],
+      "highlightEn": "Key points are free to read. Use them to review units you find difficult.",
       "highlight": "要点は無料で読めます。苦手な単元の復習にお使いください。",
       "id": 9,
       "date": "2026/10/5",
       "releaseVersion": "2.1.1",
+      "subtitleEn": "Released Oct 5, 2026 · ver 2.1.1",
       "subtitle": "2026/10/5 公開　ver 2.1.1"
     },
     {
+      "titleEn": "Kiwami Pass Vol. 2, Autumn Leaves, and new problems",
       "title": "極みパス Vol.2と紅葉スキン、問題の見直し",
+      "bodyEn": "Kiwami Pass Vol. 2, “Autumn Glory and Foxfire Glow,” starts October 1. Rewards include 4 profile frames (Falling Maple Leaves, Foxfire Glow, Autumn Tatsuta River, and Autumn Glory), 2 titles (Autumn Glory Solver and October Mastery), and 2 icons (Kitsunemen and Momiji). Autumn Leaves, the fifth skin, costs 100 coins. Maple leaves drift across a sunset sky, foxfire glows, and music varies by screen.\n\nProblem updates\nWe revised problems in 23 areas across Math I, A, II, B, III, and C.\n• We added new problem types. For example, in Math III you can solve limits where the method depends on the common ratio r. In Math A you can use the power of a point theorem with 2 chords that intersect inside a circle.\n• More combinations of numbers and figures make repeat problems less likely.\n• Full solutions use standard textbook notation, and we corrected errors in some answers and explanations.\n\nCommon Test Prep\n• We redesigned the library and practice screen. With the booklet open, enter answers in the drawer at the bottom on iPhone or in the answer panel on the right on iPad.\n• The on-screen keypad moves to the next box after you enter 1 character. On iPhone, work through 1 part at a time. On iPad, see all parts at once and collapse them as you finish.\n• After grading, see your score, a breakdown by part, and your previous score before opening the answer booklet.\n• The library and practice screen each have their own music.",
       "body": "10月1日から極みパス Vol.2「錦秋と狐火」が始まります。報酬はプロフィール枠4種（散り紅葉・狐火・竜田川・錦秋）、二つ名2種（錦秋の解者・十月の極み）、アイコン2種（キツネメン・モミジ）です。あわせて、5つ目のスキン「紅葉」をコイン100枚で交換できるようにしました。夕焼け空に紅葉が舞い、狐火がともる背景で、場面ごとに専用のBGMが流れます。\n\n【問題の見直し】\n数学I・A・II・B・III・Cの23分野の問題を見直しました。\n・新しい問題の型を加えました。たとえば数学IIIでは、公比 r の値によって求め方が変わる極限を、数学Aでは、円の内部で交わる2本の弦に方べきの定理を使う問題を解けます。\n・数値や図形の組み合わせを増やし、同じ問題に当たりにくくしました。\n・詳しい解説の数式を教科書の書き方にそろえ、答えや解説の誤りを直しました。\n\n【共通テスト対策】\n・教材一覧と演習画面を新しくしました。問題冊子を見ながら、iPhoneは画面下の引き出し、iPadは右側の解答欄に入力します。\n・画面のキーで1マス1文字ずつ入力すると、次のマスへ自動で進みます。iPhoneは小問を1問ずつ、iPadは全小問を並べて解き終えた小問をたためます。\n・採点後は得点、小問ごとの内訳、前回の得点を確かめてから、解答・解説の冊子を読めます。\n・教材一覧と演習中に、それぞれ専用のBGMが流れます。",
       "heroIcon": "leaf.fill",
       "bullets": [
         {
+          "textEn": "Kiwami Pass Vol. 2, “Autumn Glory and Foxfire Glow,” starts October 1",
           "icon": "calendar",
           "text": "極みパス Vol.2「錦秋と狐火」を10月1日から開催"
         },
         {
+          "textEn": "New rewards: 4 profile frames, 2 titles, and 2 icons",
           "icon": "gift.fill",
           "text": "新しい報酬はプロフィール枠4種・二つ名2種・アイコン2種"
         },
         {
+          "textEn": "The Autumn Leaves skin costs 100 coins and has different music by screen",
           "icon": "paintpalette.fill",
           "text": "紅葉スキンをコイン100枚で交換可能に（場面ごとの専用BGMつき）"
         },
         {
+          "textEn": "Revised 23 areas across Math I, A, II, B, III, and C and added new problem types",
           "icon": "plus.square.on.square",
           "text": "数学I・A・II・B・III・Cの23分野を見直し、新しい問題の型を追加"
         },
         {
+          "textEn": "More combinations of numbers and figures make repeat problems less likely",
           "icon": "shuffle",
           "text": "数値と図形の組み合わせを増やし、同じ問題を出にくく"
         },
         {
+          "textEn": "Full solutions now use textbook notation, with errors corrected",
           "icon": "checkmark.seal",
           "text": "解説の数式を教科書の書き方に統一し、誤りを修正"
         },
         {
+          "textEn": "Redesigned the Common Test Prep library and practice screen",
           "icon": "doc.text",
           "text": "共通テスト対策の教材一覧と演習画面を新しく"
         },
         {
+          "textEn": "Enter 1 character per box. After grading, see a breakdown by part and your previous score.",
           "icon": "square.grid.3x3",
           "text": "解答は1マス1文字のキー入力、採点後は小問ごとの内訳と前回の得点"
         }
       ],
+      "highlightEn": "October's Kiwami Pass features autumn leaves and foxfire. Enjoy the theme as you try the updated problems.",
       "highlight": "10月の極みパスは紅葉と狐火がテーマです。見直した問題とあわせてお楽しみください。",
       "id": 8,
       "date": "2026/9/27",
       "releaseVersion": "2.1.0",
+      "subtitleEn": "Released Sep 27, 2026 · ver 2.1.0",
       "subtitle": "2026/9/27 公開　ver 2.1.0"
     },
     {
+      "titleEn": "New practice for exponential and logarithmic functions",
       "title": "指数・対数関数の単元演習を追加しました",
+      "bodyEn": "You can now practice the “Exponential and logarithmic functions” unit for free. View, save, or share PDFs for the problem booklet and the answers and solutions. Enter your answers with the booklet open to get a score out of 15.",
       "body": "指数・対数関数の単元演習を無料で利用できるようにしました。問題冊子と解答解説のPDFを表示し、端末へ保存したり共有したりできます。冊子を見ながら解答を入力すると、15点満点で採点されます。",
       "heroIcon": "function",
       "bullets": [
         {
+          "textEn": "Free practice for “Exponential and logarithmic functions”",
           "icon": "function",
           "text": "指数・対数関数の単元演習を無料で利用可能に"
         },
         {
+          "textEn": "View PDFs of the problem booklet and the answers and solutions",
           "icon": "doc.text",
           "text": "問題冊子と解答解説のPDFを表示"
         },
         {
+          "textEn": "Save PDFs to your device",
           "icon": "square.and.arrow.down",
           "text": "PDFを端末へ保存"
         },
         {
+          "textEn": "Share PDFs",
           "icon": "square.and.arrow.up",
           "text": "PDFを共有"
         },
         {
+          "textEn": "Enter answers while viewing the booklet",
           "icon": "pencil.and.list.clipboard",
           "text": "冊子を見ながら解答を入力"
         },
         {
+          "textEn": "Get a score out of 15",
           "icon": "checkmark.seal",
           "text": "15点満点で採点"
         }
       ],
+      "highlightEn": "Work through the problem booklet, then use your score and the answers and solutions to review.",
       "highlight": "問題冊子を見ながら解き、解答解説と採点で振り返れます。",
       "id": 7,
       "date": "2026/9/8",
       "releaseVersion": "2.0.2",
+      "subtitleEn": "Released Sep 8, 2026 · ver 2.0.2",
       "subtitle": "2026/9/8 公開　ver 2.0.2"
     },
     {
+      "titleEn": "Version 2.0.1 is out",
       "title": "ver 2.0.1 を公開しました",
+      "bodyEn": "Version 2.0.1 fixes problems where correct answers were marked wrong because of the order in which you entered them. The 2 terms of a recurrence relation can now go in either order if the expression is equivalent. We also reviewed answer fields in every unit. We fixed problems where correct answers such as negative fractions couldn't be entered and corrected answer formats for fractions, square roots, and equations.\n\nGrading\n• Enter the 2 terms of a recurrence relation in either order as long as the expression is equivalent.\n• We improved grading for answers where order doesn't matter, including factors and multiple real solutions.\n\nAnswer fields\n• We fixed problems where some correct answers, including negative fractions, couldn't be entered.\n• We reviewed answer formats for fractions, square roots, and equations of tangents across all units.\n\nEntering answers\n• We improved voice input and external keyboard support, and made it easier to delete or clear fractions.\n• Your bookmarked problems carry over to the new answer format.\n\nMoon Viewing skin\n• The title screen, practice, Review, results, Leaderboard, and other screens now have their own music.",
       "body": "ver 2.0.1では、解き方が合っているのに入力順の違いで不正解になる問題を見直しました。漸化式の2つの項は、逆の順番に書いても同じ式なら正解になります。あわせて全単元の解答欄を点検し、負の分数など一部で正しい答えを入力できなかった問題や、分数・√・方程式の解答形式を修正しました。\n\n【解答判定】\n・漸化式の2つの項を逆順で入力しても、同じ式なら正解になります。\n・因数や複数の実数解など、順序を問わない解答を見直しました。\n\n【解答欄】\n・負の分数など、一部で正しい答えへ到達できなかった問題を修正しました。\n・分数、√、接線の方程式などの解答形式を全単元で点検しました。\n\n【入力操作】\n・音声入力、外付けキーボード、分数欄の削除とクリアを改善しました。\n・保存済みのブックマーク問題も、新しい解答形式へ安全に移行します。\n\n【月見スキン】\n・タイトル、演習、復習、リザルト、ランキングなどに専用BGMを追加しました。",
       "heroIcon": "checkmark.circle.fill",
       "bullets": [
         {
+          "textEn": "Enter the same 2 terms of a recurrence relation in either order",
           "icon": "arrow.left.arrow.right",
           "text": "漸化式の同じ2項を逆順で入力しても正解に"
         },
         {
+          "textEn": "Improved grading for factors and multiple solutions that can go in any order",
           "icon": "list.number",
           "text": "順序を問わない因数・複数解の判定を改善"
         },
         {
+          "textEn": "Reviewed answer fields and accepted answers in every unit",
           "icon": "rectangle.and.pencil.and.ellipsis",
           "text": "全単元の解答欄と正解候補を再点検"
         },
         {
+          "textEn": "Fixed problems where correct answers such as negative fractions couldn't be entered",
           "icon": "divide",
           "text": "負の分数など入力できなかった正解を修正"
         },
         {
+          "textEn": "Improved voice input and external keyboard support",
           "icon": "mic.fill",
           "text": "音声入力と外付けキーボード操作を改善"
         },
         {
+          "textEn": "Bookmarked problems carry over to the new answer format",
           "icon": "bookmark.fill",
           "text": "保存済み問題を新しい解答形式へ安全に移行"
         },
         {
+          "textEn": "Added music for different screens in the Moon Viewing skin",
           "icon": "moon.stars.fill",
           "text": "月見スキンに場面別の専用BGMを追加"
         }
       ],
+      "highlightEn": "These fixes help ensure correct answers are accepted regardless of input order or answer field issues.",
       "highlight": "正しく解けた答えを、入力順や解答欄の都合で不正解にしないための品質改善です。",
       "id": 6,
       "date": "2026/8/31",
       "releaseVersion": "2.0.1",
+      "subtitleEn": "Released Aug 31, 2026 · ver 2.0.1",
       "subtitle": "2026/8/31 公開　ver 2.0.1"
     },
     {
       "id": 5,
       "date": "2026/8/27",
+      "titleEn": "Season 2 starts September 1!",
       "title": "シーズン2は 9/1 開幕！",
+      "subtitleEn": "Starts Sep 1, 2026",
       "subtitle": "開催開始　2026/9/1",
       "heroIcon": "flame.fill",
+      "bodyEn": "Ranked Match Season 1 ends August 31 and Season 2 starts September 1.\n\n• Your rating drops by 500 at the start of a new season, with a minimum of 1,000.\n• You can change your grade or track once during the season. If you do, your rating resets to 1,000.\n• Choose your grade again for this season before playing.\n• The topics expand: Grade 10 students get Trigonometric ratios and Properties of geometric figures. Grade 11 students get Trigonometric functions and Exponential and logarithmic functions, and choose 2 units. Grade 12 Science students get Differentiation in Math III and both Math C units.\n• Rankings are compiled during the first 3 days.\n• Earn titles based on the rank you reach.\n\nSeasons will gradually move to a monthly schedule. Aim for the top rank, Sugoku Master, in the new season!",
       "body": "極位戦シーズン1は 8/31 で終了し、9/1 からシーズン2が始まります。\n\n・シーズンが替わると、レートは500下がって再スタートします（1000未満にはなりません）\n・シーズン中に1回だけ所属（学年・文理）を変更できます（変更するとレートは1000からやり直し）\n・参戦には今シーズンの学年の選び直しが必要です\n・出題範囲が広がります（高1：三角比・図形の性質が追加／高2：三角関数・指数関数と対数関数が追加、選択単元は2つ／高3理系：数学IIIの微分法と数学Cの両単元が追加）\n・シーズン開始から3日間はランキング集計期間です\n・到達したランクに応じて称号（二つ名）を獲得できます\n\nシーズンは今後、毎月区切りの開催へ順次移行します。新しいシーズンも「数極マスター」を目指して挑戦しましょう！",
       "bullets": [
         {
+          "textEn": "Season 2 starts September 1",
           "icon": "calendar",
           "text": "9/1 からシーズン2がスタート"
         },
         {
+          "textEn": "Start with a rating 500 points lower, with a minimum of 1,000",
           "icon": "arrow.counterclockwise",
           "text": "レートは500下がって再スタート（1000未満にはならない）"
         },
         {
+          "textEn": "Choose your grade again for the new season before playing",
           "icon": "graduationcap.fill",
           "text": "参戦には今シーズンの学年を選び直し"
         },
         {
+          "textEn": "More topics by grade, including Trigonometric ratios and Properties of geometric figures in Grade 10",
           "icon": "book.closed.fill",
           "text": "学年ごとに出題範囲が拡大（高1は三角比・図形の性質が追加）"
         },
         {
+          "textEn": "Rankings are compiled during the first 3 days",
           "icon": "clock.badge.checkmark",
           "text": "開始から3日間はランキング集計期間"
         },
         {
+          "textEn": "Earn titles based on the rank you reach",
           "icon": "rosette",
           "text": "到達したランクに応じて称号（二つ名）を獲得"
         }
       ],
+      "highlightEn": "Seasons will move to a monthly schedule. Aim for this season's top rank, Sugoku Master!",
       "highlight": "シーズンは今後、毎月区切りの開催へ移行します。新シーズンの頂点「数極マスター」を目指そう！"
     },
     {
+      "titleEn": "Version 1.5 is out",
       "title": "ver 1.5 を公開しました",
+      "bodyEn": "Version 1.5 adds Rare profile icons, animated effects for profile frames, a Shop where you can spend coins, and Friends. You can get to Ranked Match in fewer taps. We also reviewed Math I & A problems and updated how backgrounds are drawn.",
       "body": "ver 1.5では、プロフィールを彩るレアアイコンと枠エフェクト、コインで交換できるショップ、フレンド機能を追加しました。極位戦への動線も短くなり、数学I・Aの問題と背景描画を広く見直しています。",
       "heroIcon": "person.crop.circle.badge.sparkles",
       "bullets": [
         {
+          "textEn": "Added 40 Rare icons with anime artwork and effects for profile frames",
           "icon": "person.crop.circle.badge.sparkles",
           "text": "アニメイラストのレアアイコン40種とプロフィール枠エフェクトを追加"
         },
         {
+          "textEn": "Browse icons, frames, and skins you can get with coins in the Shop",
           "icon": "bag.fill",
           "text": "コイン交換できるアイコン・枠・スキンをショップで一覧化"
         },
         {
+          "textEn": "Send friend requests and switch between Overall and Friends on the Leaderboard",
           "icon": "person.2.fill",
           "text": "フレンド申請と、全国／フレンドランキングの切り替えに対応"
         },
         {
+          "textEn": "Start a Ranked Match or open the Leaderboard from the title screen",
           "icon": "flame.fill",
           "text": "極位戦の参戦とランキングをタイトルから素早く選択可能に"
         },
         {
+          "textEn": "Premium members get 20 coins each Ranked Match season",
           "icon": "crown.fill",
           "text": "プレミアム特典として極位戦のシーズンごとに20コインを付与"
         },
         {
+          "textEn": "Fixed unclear conditions, unreduced fractions, diagrams, rounding, and difficulty in Math I & A",
           "icon": "function",
           "text": "数学I・Aの曖昧な条件、未約分、図、丸め方、難易度の不具合を修正"
         },
         {
+          "textEn": "The title screen background runs more efficiently and has new digital math effects",
           "icon": "sparkles",
           "text": "タイトル背景を軽量な描画方式へ移行し、サイバー数式表現も刷新"
         }
       ],
+      "highlightEn": "Earn coins in practice, make your profile your own, and compete with friends.",
       "highlight": "演習でコインを集め、自分らしいプロフィールでフレンドと競えるようになりました。",
       "id": 4,
       "date": "2026/8/26",
       "releaseVersion": "1.5",
+      "subtitleEn": "Released Aug 26, 2026 · ver 1.5",
       "subtitle": "2026/8/26 公開　ver 1.5"
     },
     {
+      "titleEn": "Version 1.4 is out",
       "title": "ver 1.4 を公開しました",
+      "bodyEn": "Thanks for using Sugoku. Version 1.4 adds a Problem Type picker so you can choose what to practice. Every unit in every course, including Math C, now has full solutions. We also improved the iPad layout for long problems.\n\nProblem Type\n• Choose a unit and difficulty, then focus on what you want to practice, such as internal division points only or external division points only.\n\nFull solutions\n• Math C's vectors, Complex plane, and Equations and curves now have solutions you can follow step by step.\n• We reviewed the working in every course so you can follow the calculations in the order you'd use on paper.\n\nLayout and practice\n• The keypad and “Check answer” button stay visible on iPad, even with long problems.\n• We made the differences between difficulty levels clearer and reduced repeat problems in 17 Math B units.",
       "body": "いつも数極をご利用いただきありがとうございます。ver 1.4では、練習したい問題の型を選べる「出題タイプ選択」を追加しました。数学Cを含む全科目のすべての単元に詳しい解説がそろい、iPadで長い問題を解くときの表示も改善しています。\n\n【出題タイプ選択】\n・単元と難易度を選んだあと、「内分点だけ」「外分点だけ」のように練習したい型へ絞り込めます。\n\n【詳しい解説】\n・数学Cのベクトル・複素数平面・式と曲線にも、答えまでを1ステップずつ追える解説を追加しました。\n・全科目の途中式を見直し、紙で解くときと同じ順番で計算を追いやすくしました。\n\n【表示と出題の改善】\n・iPadで長い問題文を表示しても、テンキーや答え合わせボタンが画面外へ隠れないようにしました。\n・数学Bの17単元で難易度ごとの違いを明確にし、同じ問題に繰り返し当たりにくくしました。",
       "heroIcon": "slider.horizontal.3",
       "bullets": [
         {
+          "textEn": "Choose which problem type to practice in 250+ cases",
           "icon": "slider.horizontal.3",
           "text": "250以上の場面で、練習したい出題タイプを選択可能に"
         },
         {
+          "textEn": "Full solutions for every unit in every course, including Math C",
           "icon": "book.closed.fill",
           "text": "数学Cを含む全科目・全単元に詳しい解説が完成"
         },
         {
+          "textEn": "The keypad and “Check answer” button stay visible on iPad with long problems",
           "icon": "ipad",
           "text": "長い問題でもテンキーや答え合わせボタンが隠れないようiPad表示を改善"
         },
         {
+          "textEn": "Follow the calculations in the same order you'd use on paper",
           "icon": "list.number",
           "text": "途中式を紙と同じ順番で追いやすい、ていねいな解説へ改善"
         },
         {
+          "textEn": "Clearer difficulty levels and more variety in 17 Math B units",
           "icon": "chart.bar.fill",
           "text": "数学Bの17単元で難易度ごとの違いと出題の多様性を改善"
         }
       ],
+      "highlightEn": "Choose a problem type to practice and open the full solution whenever you get stuck.",
       "highlight": "練習したい型を選び、分からないところはその場で詳しい解説を確認できます。",
       "id": 3,
       "date": "2026/8/23",
       "releaseVersion": "1.4",
+      "subtitleEn": "Released Aug 23, 2026 · ver 1.4",
       "subtitle": "2026/8/23 公開　ver 1.4"
     },
     {
       "id": 2,
       "date": "2026/8/7",
+      "titleEn": "Version 1.2.4 is out",
       "title": "ver 1.2.4 を公開しました",
+      "bodyEn": "Thanks for using Sugoku. Version 1.2.4 fixes several issues with answer fields that you reported through Send Feedback.\n\nFixes\n• Fixed a crash that could occur when starting Practice by unit on iPad.\n• Fixed a bug that sometimes required you to enter 1 as the denominator when the answer was an integer.\n• Fixed missing square-root symbols and the layout of fractions within fractions, including in problems that ask you to rationalize a denominator.\n• Fixed some problems in “Applications of recurrence relations” that marked correct answers wrong.\n\nNew material\n• We substantially expanded Math III's Functions and limits, Differentiation, and Integration with more textbook-style problems.\n• We added 10 units in Random variables and statistical inference and Sequences in Math B, bringing the total to 235.\n• A tutorial now explains the rules the first time you open Ranked Match.\n\nIf you spot an issue, tap “Send Feedback” in Settings to let us know.",
       "body": "いつも数極をご利用いただきありがとうございます。ver 1.2.4 を公開しました。意見箱にいただいたご報告をもとに、解答欄まわりの不具合をまとめて修正しています。\n\n【不具合の修正】\n・iPad で単元別演習を始めようとするとアプリが終了することがある問題を修正しました。\n・答えが整数になる問題で、分母に「1」を入力させられることがあったのを修正しました。\n・有理化などで、解答欄の √ が表示されなかったり、分数の中の分数が崩れて表示されたりしていたのを修正しました。\n・数列「漸化式の応用」で、正しく入力しても正解にならない問題があったのを修正しました。\n\n【収録内容の追加】\n・数学III「関数と極限」「微分法・積分法」を教科書の型に沿って大幅に拡充しました。\n・数学B「統計的な推測」「数列」に10単元を追加し、収録は全235単元になりました。\n・極位戦をはじめて開いたときに、ルールを説明するチュートリアルを表示するようにしました。\n\nお気づきの点がありましたら、設定の「意見箱」からお気軽にお知らせください。",
       "heroIcon": "checkmark.seal.fill",
+      "subtitleEn": "Released Aug 7, 2026 · ver 1.2.4",
       "subtitle": "2026/8/7 公開　ver 1.2.4",
       "bullets": [
         {
+          "textEn": "Fixed a crash when starting practice on iPad",
           "icon": "ipad",
           "text": "iPad で演習を始めるときにアプリが終了することがある不具合を修正"
         },
         {
+          "textEn": "Fixed an issue that could require 1 as the denominator of an integer answer",
           "icon": "function",
           "text": "整数が答えなのに分母へ「1」を入力させられる不具合を修正"
         },
         {
+          "textEn": "Fixed missing square-root symbols and the layout of nested fractions in answer fields",
           "icon": "x.squareroot",
           "text": "解答欄の √ が出ない／分数の中の分数が崩れる表示を修正"
         },
         {
+          "textEn": "Fixed grading for correct answers in “Applications of recurrence relations”",
           "icon": "checkmark.circle",
           "text": "「漸化式の応用」で正しい答えが正解にならない不具合を修正"
         },
         {
+          "textEn": "Expanded Math III and Math B, bringing the total to 235 units",
           "icon": "books.vertical.fill",
           "text": "数学III・数学B を拡充し、収録は全235単元に"
         }
       ],
+      "highlightEn": "Thanks for reporting these issues. If you spot anything else, tap “Send Feedback” in Settings.",
       "highlight": "不具合のご報告ありがとうございました。お気づきの点は設定の「意見箱」からお寄せください。"
     },
     {
       "id": 1,
       "date": "2026/7/1",
+      "titleEn": "Season 1 is here!",
       "title": "シーズン1 開幕！",
+      "bodyEn": "Season 1 of Ranked Match runs from July 1 to August 31, 2026.\n\n• Choose your grade and play 1 ranked match per day.\n• Correct answers raise your rating and help you move up in rank.\n• Leaderboards are grouped by grade, with separate rankings for Grade 12 Humanities and Science students.\n• Rankings are compiled during the first 3 days.\n• Earn titles based on the rank you reach.\n\nAs your rating rises, you'll face tougher topics and problems. Aim for this season's top rank, Sugoku Master!",
       "body": "極位戦シーズン1が開幕しました（期間：2026/7/1 〜 2026/8/31）。\n\n・学年を選んで、1日1回の極位戦に挑戦しよう\n・正解でレーティングが上がり、ランクが昇格します\n・ランキングは学年別（高校3年生は文系・理系別）\n・シーズン開始から3日間はランキング集計期間です\n・到達したランクに応じて称号（二つ名）を獲得できます\n\nレートが上がるほど手強い単元・難易度が出題されます。今シーズンの頂点「数極マスター」を目指して挑戦しましょう！",
       "heroIcon": "flame.fill",
+      "subtitleEn": "July 1–August 31, 2026",
       "subtitle": "開催期間　2026/7/1 〜 8/31",
       "bullets": [
         {
+          "textEn": "Choose your grade and play 1 ranked match per day",
           "icon": "graduationcap.fill",
           "text": "学年を選んで、1日1回の極位戦に挑戦"
         },
         {
+          "textEn": "Answer correctly to raise your rating and move up in rank",
           "icon": "chart.line.uptrend.xyaxis",
           "text": "正解でレートが上がり、ランクが昇格"
         },
         {
+          "textEn": "Leaderboards by grade, with separate rankings for Grade 12 Humanities and Science students",
           "icon": "list.number",
           "text": "ランキングは学年別（高3は文系・理系別）"
         },
         {
+          "textEn": "Rankings are compiled during the first 3 days",
           "icon": "clock.badge.checkmark",
           "text": "開始から3日間はランキング集計期間"
         },
         {
+          "textEn": "Earn titles based on the rank you reach",
           "icon": "rosette",
           "text": "到達したランクに応じて称号（二つ名）を獲得"
         }
       ],
+      "highlightEn": "Problems get harder as your rating rises. Aim for this season's top rank, Sugoku Master!",
       "highlight": "レートが上がるほど手強い問題が出題されます。今シーズンの頂点「数極マスター」を目指そう！"
     }
   ]
