@@ -2,6 +2,62 @@
   "_comment": "数極アプリのお知らせ。ここを編集して git push すると、アプリを更新しなくても数分で全端末に反映されます。書式は https://github.com/ottub/MathProblemApp の tools/notices_schema.md を参照。",
   "notices": [
     {
+      "title": "新しく「講義」が始まりました",
+      "titleEn": "New: Lectures",
+      "body": "タイトル画面に「講義」を追加しました。代数・幾何・解析・統計の115の講義で、高校数学を最初から順に学べます。読み終えたら、その単元の問題にそのまま進めます。\n\n共通テスト対策には、通し模試の第7回が加わりました。",
+      "bodyEn": "Lectures are now on the title screen: 115 lectures in Algebra, Geometry, Analysis and Statistics that walk through high school math in order (in Japanese). When you finish one, you can go straight to practice problems on the same topic.\n\nMock Exam 7 has been added to Common Test prep.",
+      "heroIcon": "book.pages",
+      "bullets": [
+        {
+          "icon": "cube.transparent",
+          "text": "ボタンで現れる図や、指で回せる立体の図で説明",
+          "textEn": "Figures that appear step by step, and 3D shapes you can rotate"
+        },
+        {
+          "icon": "magnifyingglass",
+          "text": "講義の一覧の上の検索欄で、言葉から講義を探せる",
+          "textEn": "Search lectures by keyword"
+        },
+        {
+          "icon": "textformat.size",
+          "text": "講義の文字の大きさを変えられる",
+          "textEn": "Adjustable text size in lectures"
+        },
+        {
+          "icon": "book.closed",
+          "text": "プレミアムと共通テスト対策プランでは、教科書4冊の PDF も読める",
+          "textEn": "With Premium or the Common Test Prep Plan, read the four textbook PDFs"
+        },
+        {
+          "icon": "qrcode",
+          "text": "学習プリント（印刷用）の QR コードから、その講義を開ける",
+          "textEn": "Open a lecture from the QR code on a printable worksheet"
+        },
+        {
+          "icon": "doc.text",
+          "text": "通し模試 第7回（数学Ⅰ・A／数学Ⅱ・B・C）を追加",
+          "textEn": "Added Mock Exam 7 (Math I・A and Math II・B・C)"
+        },
+        {
+          "icon": "arrow.down.circle",
+          "text": "教科書・共通テストの冊子・スキンの曲は、使うときにダウンロード",
+          "textEn": "Textbooks, booklets and skin music download when you first use them"
+        },
+        {
+          "icon": "globe",
+          "text": "英語表示では、共通テスト対策以外の画面・ヒント・解説も英語に",
+          "textEn": "In English, every screen except Common Test prep, plus hints and explanations, is in English"
+        }
+      ],
+      "highlight": "共通テストの冊子の多くを作り直したため、作り直した冊子では前の版の書き込みが表示されません。お知らせは、書き込みのあった冊子を開いたときだけ出ます。",
+      "highlightEn": "Many Common Test booklets have been rebuilt. Notes written on the previous version of a rebuilt booklet are not shown. A message appears only when you open a booklet that had notes.",
+      "id": 19,
+      "date": "2026/12/10",
+      "releaseVersion": "2.5.0",
+      "subtitle": "2026/12/10 公開　ver 2.5.0",
+      "subtitleEn": "Released 2026/12/10 · ver 2.5.0"
+    },
+    {
       "titleEn": "Kiwami Pass: Snowlight and New Year's Eve + Winter Snow skin",
       "title": "極みパス「雪明かりと除夜」開催。新スキン「雪」も登場",
       "bodyEn": "The 30-tier Kiwami Pass, “Snowlight and New Year's Eve,” runs December 1–31. It has 8 exclusive rewards: the Powder Snow, Winter Icicles, Yuzu Bath, and New Year's Eve profile frames, the Snowlight Solver and December Mastery titles, and the Yukiusagi and Joya icons. The other 22 tiers award coins. The new Winter Snow skin costs 100 coins in the Shop. Practice against a snowy daytime landscape with its own music.\n\nWe redesigned the title screen, Units, quizzes, results, Leaderboard, Settings, Titles, Shop, and Kiwami Pass, and made diagrams and tables in problems easier to read. Common Test Prep now has 15 new practice booklets, 1 for each of 15 math topics.",
