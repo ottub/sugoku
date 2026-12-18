@@ -2,6 +2,42 @@
   "_comment": "数極アプリのお知らせ。ここを編集して git push すると、アプリを更新しなくても数分で全端末に反映されます。書式は https://github.com/ottub/MathProblemApp の tools/notices_schema.md を参照。",
   "notices": [
     {
+      "title": "共通テスト対策の解説冊子をA4レイアウトに改訂しました",
+      "titleEn": "Common Test booklets rebuilt in A4 layout",
+      "body": "共通テスト対策の全135冊（単元別121冊・通し模試14冊）で、解答・解説冊子をA4の新レイアウトへ作り直しました。表紙に分野・目標時間・推定平均点・問題のつながり・解き進め方をまとめ、各大問の冒頭に全体の流れをつかめる図と要点を載せています。\n\nあわせて全135冊の問題文・誘導・数値を見直し、単元別演習に「ベクトル 009」を追加しました。",
+      "bodyEn": "All 135 Common Test booklets (121 by topic, 14 full mock exams) have been rebuilt with a new A4 answer-and-explanation layout. Each cover now shows the field, target time, estimated average score and how to work through the problems, and each major question opens with an overview diagram and key points.\n\nProblems, guidance and numbers across all 135 booklets were also reviewed, and \"Vector 009\" was added to the topic exercises.",
+      "heroIcon": "doc.text",
+      "bullets": [
+        {
+          "icon": "doc.text",
+          "text": "全135冊の解答・解説冊子をA4の新レイアウトへ作り直し",
+          "textEn": "All 135 booklets rebuilt in the new A4 layout"
+        },
+        {
+          "icon": "plus.circle",
+          "text": "単元別演習に「ベクトル 009」を追加",
+          "textEn": "Added \"Vector 009\" to the topic exercises"
+        },
+        {
+          "icon": "arrow.down.circle",
+          "text": "教科書・共通テスト冊子のダウンロード失敗時は、最新情報を取得して自動で再試行",
+          "textEn": "Downloads that fail now retry automatically with the latest data"
+        },
+        {
+          "icon": "lock.shield",
+          "text": "採点結果・学習記録・ブックマークのデータ保護を強化",
+          "textEn": "Stronger protection for results, study records and bookmarks"
+        }
+      ],
+      "highlight": "更新された冊子では、これまでの書き込みは表示されません。お知らせは、書き込みのあった冊子を開いたときだけ出ます。",
+      "highlightEn": "Notes written on the previous version of an updated booklet are not shown. A message appears only when you open a booklet that had notes.",
+      "id": 20,
+      "date": "2026/12/18",
+      "releaseVersion": "2.6.0",
+      "subtitle": "2026/12/18 公開　ver 2.6.0",
+      "subtitleEn": "Released 2026/12/18 · ver 2.6.0"
+    },
+    {
       "title": "新しく「講義」が始まりました",
       "titleEn": "New: Lectures",
       "body": "タイトル画面に「講義」を追加しました。代数・幾何・解析・統計の115の講義で、高校数学を最初から順に学べます。読み終えたら、その単元の問題にそのまま進めます。\n\n共通テスト対策には、通し模試の第7回が加わりました。",
