@@ -2,6 +2,42 @@
   "_comment": "数極アプリのお知らせ。ここを編集して git push すると、アプリを更新しなくても数分で全端末に反映されます。書式は https://github.com/ottub/MathProblemApp の tools/notices_schema.md を参照。",
   "notices": [
     {
+      "title": "極位戦に「探求モード」を追加",
+      "titleEn": "New Explore Mode in Ranked Battles",
+      "body": "27の中単元ごとにレートがつく「探求モード」を追加しました。時間制限もリセットもなく、自分のペースで解き続けられます。ご意見や問題の報告も、アプリから直接送れるようになりました。",
+      "bodyEn": "Explore Mode gives you a separate rating for each of 27 topics. There is no time limit and no reset, so you can keep solving at your own pace. You can now also send feedback and problem reports directly from the app.",
+      "heroIcon": "safari",
+      "bullets": [
+        {
+          "icon": "chart.line.uptrend.xyaxis",
+          "text": "出題の難しさはレートに合わせて自動で変わります",
+          "textEn": "Problem difficulty adjusts automatically to your rating"
+        },
+        {
+          "icon": "trophy",
+          "text": "中単元ごとのランキングと、プロフィールに上位3つの単元を表示",
+          "textEn": "Rankings for each topic, with your top three topics on your profile"
+        },
+        {
+          "icon": "envelope.open",
+          "text": "ご意見・問題の報告をメールなしで送信（iCloud へのサインインが必要です）",
+          "textEn": "Send feedback and problem reports without email (requires iCloud sign-in)"
+        },
+        {
+          "icon": "arrow.triangle.2.circlepath",
+          "text": "共通テスト対策の冊子が前の版のまま残っていたときは、開くときに最新の冊子へ入れ替えます",
+          "textEn": "Common Test booklets left over from an earlier version are replaced with the latest ones when you open them"
+        }
+      ],
+      "highlight": "探求モードを途中でやめたりアプリを離れたりしたときは、表示中の問題が1回だけ不正解になります。",
+      "highlightEn": "If you quit Explore Mode or leave the app partway through, the problem on screen counts as one incorrect answer.",
+      "id": 21,
+      "date": "2026/12/21",
+      "releaseVersion": "2.7.0",
+      "subtitle": "2026/12/21 公開　ver 2.7.0",
+      "subtitleEn": "Released 2026/12/21 · ver 2.7.0"
+    },
+    {
       "title": "共通テスト対策の解説冊子をA4レイアウトに改訂しました",
       "titleEn": "Common Test booklets rebuilt in A4 layout",
       "body": "共通テスト対策の全135冊（単元別121冊・通し模試14冊）で、解答・解説冊子をA4の新レイアウトへ作り直しました。表紙に分野・目標時間・推定平均点・問題のつながり・解き進め方をまとめ、各大問の冒頭に全体の流れをつかめる図と要点を載せています。\n\nあわせて全135冊の問題文・誘導・数値を見直し、単元別演習に「ベクトル 009」を追加しました。",
