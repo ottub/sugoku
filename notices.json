@@ -2,6 +2,17 @@
   "_comment": "数極アプリのお知らせ。ここを編集して git push すると、アプリを更新しなくても数分で全端末に反映されます。書式は https://github.com/ottub/MathProblemApp の tools/notices_schema.md を参照。",
   "notices": [
     {
+      "id": 22,
+      "date": "2027/1/1",
+      "title": "1月の極みパス、新しいテーマは次の版から",
+      "titleEn": "January Kiwami Pass: new theme in the next version",
+      "subtitle": "2027/1/1 から次の版の公開まで",
+      "subtitleEn": "From Jan 1, 2027 until the next version",
+      "body": "1月の極みパスは、新しいテーマと限定の報酬の準備が元日に間に合いませんでした。お待たせして申し訳ありません。\n\n次の版を公開するまでは、極みパスにテーマ名が表示されず、30段の報酬はすべてコインになります。段の進み方は、これまでと同じです。\n\n次の版を公開したら、このお知らせの画面でご案内します。",
+      "bodyEn": "The new theme and exclusive rewards for January's Kiwami Pass weren't ready in time for New Year's Day. We're sorry for the wait.\n\nUntil the next version is out, the pass shows no theme name and all 30 tiers award coins. You move up tiers the same way as before.\n\nWe'll post here when the next version is available.",
+      "heroIcon": "calendar"
+    },
+    {
       "title": "極位戦に「探求モード」を追加",
       "titleEn": "New Explore Mode in Ranked Battles",
       "body": "27の中単元ごとにレートがつく「探求モード」を追加しました。時間制限もリセットもなく、自分のペースで解き続けられます。ご意見や問題の報告も、アプリから直接送れるようになりました。",
