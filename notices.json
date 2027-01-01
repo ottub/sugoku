@@ -2,6 +2,47 @@
   "_comment": "数極アプリのお知らせ。ここを編集して git push すると、アプリを更新しなくても数分で全端末に反映されます。書式は https://github.com/ottub/MathProblemApp の tools/notices_schema.md を参照。",
   "notices": [
     {
+      "title": "1月の極みパス「初硯と墨の香」が始まりました",
+      "titleEn": "January Kiwami Pass: First Inkstone and Ink Scent",
+      "body": "極みパスに1月のテーマ「初硯と墨の香」と8つの限定報酬が加わりました。アップデート前に受け取った段の限定報酬もお届けします。新スキン「墨」と、共通テスト対策の新しい冊子27冊も追加しました。",
+      "bodyEn": "The January theme, First Inkstone and Ink Scent, and its 8 exclusive rewards are now in the Kiwami Pass. Exclusive rewards for tiers you claimed before updating are delivered too. We also added the Sumi Ink skin and 27 new Common Test booklets (in Japanese).",
+      "heroIcon": "paintbrush.pointed.fill",
+      "bullets": [
+        {
+          "icon": "gift.fill",
+          "text": "1月31日まで。限定報酬は、プロフィール枠4つ・二つ名2つ・アイコン2つ",
+          "textEn": "Through January 31. Exclusive rewards: 4 profile frames, 2 titles and 2 icons"
+        },
+        {
+          "icon": "arrow.down.circle.fill",
+          "text": "アップデート前に受け取った段の限定報酬は、アップデート後にお届けします",
+          "textEn": "Exclusive rewards for tiers you claimed before updating are delivered after you update"
+        },
+        {
+          "icon": "paintpalette.fill",
+          "text": "新スキン「墨」をショップに追加（100コイン）",
+          "textEn": "New Sumi Ink skin in the shop (100 coins)"
+        },
+        {
+          "icon": "book.fill",
+          "text": "共通テスト対策は単元別148冊・通し模試16冊になりました。62冊は問題や解説を見直しました",
+          "textEn": "Common Test prep now has 148 topic booklets and 16 mock exams, with 62 booklets revised (in Japanese)"
+        },
+        {
+          "icon": "checkmark.circle.fill",
+          "text": "シーズンが替わった直後の案内が白い画面になることがある不具合などを修正しました",
+          "textEn": "Fixed the new-season screen that could appear blank, and other issues"
+        }
+      ],
+      "highlight": "更新された共通テスト対策の冊子では、これまでの書き込みが表示されなくなります。",
+      "highlightEn": "Notes you wrote in a Common Test booklet that has been updated will no longer be shown.",
+      "id": 23,
+      "date": "2027/1/1",
+      "releaseVersion": "2.8.0",
+      "subtitle": "2027/1/1 公開　ver 2.8.0",
+      "subtitleEn": "Released 2027/1/1 · ver 2.8.0"
+    },
+    {
       "id": 22,
       "date": "2027/1/1",
       "title": "1月の極みパス、新しいテーマは次の版から",
